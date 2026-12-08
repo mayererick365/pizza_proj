@@ -16,8 +16,6 @@ Este projeto simula a análise de uma pizzaria, do banco de dados ao painel de g
 
 **▶ [Abrir o dashboard no Looker Studio](https://datastudio.google.com/reporting/a133c829-f734-409b-9321-3c19d05bf5db)**
 
-![Página de vendas do dashboard](prints/1-vendas.jpg)
-
 ---
 
 ## Sumário
