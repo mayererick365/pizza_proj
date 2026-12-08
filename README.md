@@ -6,6 +6,18 @@ Projeto de estudo em análise de dados sobre uma pizzaria: modelagem do banco, c
 
 **Dashboard:** [abrir o relatório](https://datastudio.google.com/reporting/a133c829-f734-409b-9321-3c19d05bf5db)
 
+## Resumo para recrutadores
+
+Este projeto simula a análise de uma pizzaria, do banco de dados ao painel de gestão. Os dados são de estudo.
+
+- **O problema:** entender o que vende, o que dá margem, o que precisa ser reposto no estoque e se a equipe acompanha a demanda.
+- **A solução:** um banco PostgreSQL na nuvem (Supabase), consultas SQL e um dashboard de cinco páginas no Looker Studio.
+- **Meu papel:** modelagem, primeiras consultas, publicação na nuvem e primeira versão do dashboard foram feitas no meu estudo. As análises avançadas tiveram apoio de IA ([detalhes](#2-como-o-projeto-foi-desenvolvido)).
+
+**▶ [Abrir o dashboard no Looker Studio](https://datastudio.google.com/reporting/a133c829-f734-409b-9321-3c19d05bf5db)**
+
+![Página de vendas do dashboard](prints/1-vendas.jpg)
+
 ---
 
 ## Sumário
@@ -257,6 +269,36 @@ O relatório tem cinco páginas, todas com filtro de data.
 | **Equipe** | Custo e horas da equipe, pessoas escaladas × pedidos por hora |
 | **Previsão (simulada)** | Previsão de receita e comparação com um modelo simples |
 
+### Prints do dashboard
+
+#### Vendas
+
+![Vendas](prints/1-vendas.jpg)
+
+![Vendas](prints/1-vendas-detalhes.jpg)
+
+#### Cardápio
+
+![Cardápio](prints/2-cardapio.jpg)
+
+![Cardápio](prints/2-cardapio-margem.jpg)
+
+#### Estoque
+
+![Estoque](prints/3-estoque.jpg)
+
+![Estoque](prints/3-estoque-capacidade.jpg)
+
+#### Equipe
+
+![Equipe](prints/4-equipe.jpg)
+
+![Equipe](prints/4-equipe-escala.jpg)
+
+#### Previsão (simulada)
+
+![Previsão (simulada)](prints/5-previsao.jpg)
+
 ### Principais números (dia 10/08/2022)
 
 | Indicador | Resultado |
@@ -296,7 +338,6 @@ O relatório tem cinco páginas, todas com filtro de data.
 - Corrigir a view de estoque.
 - Coletar ou gerar um histórico maior, com a origem bem identificada.
 - Praticar Python, que não entrou na versão final do projeto.
-- Adicionar prints dos dashboards neste documento.
 
 ---
 
