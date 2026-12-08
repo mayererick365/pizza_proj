@@ -275,25 +275,17 @@ O relatório tem cinco páginas, todas com filtro de data.
 
 ![Vendas](prints/1-vendas.jpg)
 
-![Vendas](prints/1-vendas-detalhes.jpg)
-
 #### Cardápio
 
 ![Cardápio](prints/2-cardapio.jpg)
-
-![Cardápio](prints/2-cardapio-margem.jpg)
 
 #### Estoque
 
 ![Estoque](prints/3-estoque.jpg)
 
-![Estoque](prints/3-estoque-capacidade.jpg)
-
 #### Equipe
 
 ![Equipe](prints/4-equipe.jpg)
-
-![Equipe](prints/4-equipe-escala.jpg)
 
 #### Previsão (simulada)
 
